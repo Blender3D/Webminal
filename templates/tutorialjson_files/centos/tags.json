@@ -1,32 +1,37 @@
 {
-  "_about": "Tags per tutorial (key = json basename). Subject tags describe the topic; operational tags describe where it can run: lab = needs the Root Lab, shared = runs in the shared shell, broken-env = cannot run in the current lab image/kernel, required-ec2 = needs a separate cloud/EC2 instance to run (e.g. the OpenStack lessons). wip = broken-env but on the roadmap to fix (bake package / rebuild kernel / update base image) - pair with broken-env, drop both when fixed.", 
+  "_about": "Tags per tutorial (key = json basename). Subject tags describe the topic; operational tags describe where it can run: lab = needs the Root Lab, shared = runs in the shared shell, ready = testbot-verified working, broken-env = cannot run in the current lab image/kernel, required-ec2 = needs a separate cloud/EC2 instance to run (e.g. the OpenStack lessons). wip = broken-env but on the roadmap to fix (bake package / rebuild kernel / update base image) - pair with broken-env, drop both when fixed. No 'ready' == in progress / not yet verified.", 
   "aclbasics": [
     "storage", 
     "filesystem", 
     "permissions", 
     "security", 
-    "lab"
+    "lab", 
+    "ready"
   ], 
   "awksedbasics": [
     "shell", 
     "text-processing", 
     "programming", 
-    "shared"
+    "shared", 
+    "ready"
   ], 
   "createnewuser": [
     "users", 
     "administration", 
-    "lab"
+    "lab", 
+    "ready"
   ], 
   "crontabbasics": [
     "cron", 
     "administration", 
-    "lab"
+    "lab", 
+    "ready"
   ], 
   "diycreateuser": [
     "users", 
     "administration", 
-    "lab"
+    "lab", 
+    "ready"
   ], 
   "dockerbasics": [
     "containers", 
@@ -56,7 +61,8 @@
   "ext4fsbasics": [
     "storage", 
     "filesystem", 
-    "lab"
+    "lab", 
+    "ready"
   ], 
   "fdisk": [
     "storage", 
@@ -75,33 +81,34 @@
     "storage", 
     "filesystem", 
     "recovery", 
-    "lab"
+    "lab", 
+    "ready"
   ], 
   "gitbasics": [
     "programming", 
     "vcs", 
     "git", 
-    "shared"
+    "lab", 
+    "ready"
   ], 
   "helloworldinc": [
     "programming", 
     "compiler", 
     "c", 
-    "lab"
+    "lab", 
+    "ready"
   ], 
   "lvm": [
     "storage", 
     "lvm", 
     "lab", 
-    "broken-env", 
-    "wip"
+    "ready"
   ], 
   "lvmbasics": [
     "storage", 
     "lvm", 
     "lab", 
-    "broken-env", 
-    "wip"
+    "ready"
   ], 
   "mongodbadmin": [
     "database", 
@@ -118,7 +125,8 @@
   "mysqlinstallation": [
     "database", 
     "mysql", 
-    "lab"
+    "lab", 
+    "ready"
   ], 
   "mysqlmariamigration": [
     "database", 
@@ -188,15 +196,15 @@
     "web-server", 
     "apache", 
     "networking", 
-    "lab"
+    "lab", 
+    "ready"
   ], 
   "setupnfs": [
     "storage", 
     "networking", 
     "nfs", 
     "lab", 
-    "broken-env", 
-    "wip"
+    "ready"
   ], 
   "setupraid": [
     "storage", 
@@ -206,7 +214,9 @@
   "setupyumrepo": [
     "package-management", 
     "yum", 
-    "lab"
+    "lab", 
+    "broken-env", 
+    "wip"
   ], 
   "sshkeysbasics": [
     "security", 
@@ -224,13 +234,15 @@
     "programming", 
     "vcs", 
     "svn", 
-    "shared"
+    "shared", 
+    "ready"
   ], 
   "swapbasics": [
     "storage", 
     "swap", 
     "memory", 
-    "lab"
+    "lab", 
+    "ready"
   ], 
   "systemctlbasics": [
     "administration", 
@@ -240,27 +252,32 @@
     "broken-env", 
     "wip"
   ], 
-  "systemmonitoringcommands": [
+  "monitoringcommands": [
     "monitoring", 
     "process", 
     "administration", 
-    "shared"
+    "shared", 
+    "ready"
   ], 
   "understandingstrace": [
     "debugging", 
     "process", 
     "programming", 
-    "lab"
+    "lab", 
+    "ready"
   ], 
   "xfsbasics": [
     "storage", 
     "filesystem", 
     "xfs", 
-    "lab"
+    "lab", 
+    "ready"
   ], 
   "yumbasics": [
     "package-management", 
     "yum", 
-    "lab"
+    "lab", 
+    "broken-env", 
+    "wip"
   ]
 }
