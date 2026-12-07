@@ -1,0 +1,283 @@
+{
+  "_about": "Tags per tutorial (key = json basename). Subject tags describe the topic; operational tags describe where it can run: lab = needs the Root Lab, shared = runs in the shared shell, ready = testbot-verified working, broken-env = cannot run in the current lab image/kernel, required-ec2 = needs a separate cloud/EC2 instance to run (e.g. the OpenStack lessons). wip = broken-env but on the roadmap to fix (bake package / rebuild kernel / update base image) - pair with broken-env, drop both when fixed. No 'ready' == in progress / not yet verified.", 
+  "aclbasics": [
+    "storage", 
+    "filesystem", 
+    "permissions", 
+    "security", 
+    "lab", 
+    "ready"
+  ], 
+  "awksedbasics": [
+    "shell", 
+    "text-processing", 
+    "programming", 
+    "shared", 
+    "ready"
+  ], 
+  "createnewuser": [
+    "users", 
+    "administration", 
+    "lab", 
+    "ready"
+  ], 
+  "crontabbasics": [
+    "cron", 
+    "administration", 
+    "lab", 
+    "ready"
+  ], 
+  "diycreateuser": [
+    "users", 
+    "administration", 
+    "lab", 
+    "ready"
+  ], 
+  "dockerbasics": [
+    "containers", 
+    "docker", 
+    "lab", 
+    "broken-env", 
+    "wip"
+  ], 
+  "dockerimages": [
+    "containers", 
+    "docker", 
+    "lab", 
+    "broken-env", 
+    "wip"
+  ], 
+  "ext3fsbasics": [
+    "storage", 
+    "filesystem", 
+    "lab"
+  ], 
+  "ext3fsfilerecovery": [
+    "storage", 
+    "filesystem", 
+    "recovery", 
+    "lab"
+  ], 
+  "ext4fsbasics": [
+    "storage", 
+    "filesystem", 
+    "lab", 
+    "ready"
+  ], 
+  "fdisk": [
+    "storage", 
+    "partitioning", 
+    "lab"
+  ], 
+  "firewalldbasics": [
+    "networking", 
+    "firewall", 
+    "security", 
+    "lab", 
+    "broken-env", 
+    "wip"
+  ], 
+  "funwithfsck": [
+    "storage", 
+    "filesystem", 
+    "recovery", 
+    "lab", 
+    "ready"
+  ], 
+  "gitbasics": [
+    "programming", 
+    "vcs", 
+    "git", 
+    "lab", 
+    "ready"
+  ], 
+  "helloworldinc": [
+    "programming", 
+    "compiler", 
+    "c", 
+    "lab", 
+    "ready"
+  ], 
+  "lvm": [
+    "storage", 
+    "lvm", 
+    "lab", 
+    "ready"
+  ], 
+  "lvmbasics": [
+    "storage", 
+    "lvm", 
+    "lab", 
+    "ready"
+  ], 
+  "mongodbadmin": [
+    "database", 
+    "mongodb", 
+    "lab", 
+    "broken-env", 
+    "wip"
+  ], 
+  "mountcommand": [
+    "storage", 
+    "filesystem", 
+    "lab"
+  ], 
+  "mysqlinstallation": [
+    "database", 
+    "mysql", 
+    "lab", 
+    "ready"
+  ], 
+  "mysqlmariamigration": [
+    "database", 
+    "mysql", 
+    "mariadb", 
+    "lab", 
+    "broken-env", 
+    "wip"
+  ], 
+  "openstackbasics": [
+    "cloud", 
+    "openstack", 
+    "required-ec2"
+  ], 
+  "openstackcinder": [
+    "cloud", 
+    "openstack", 
+    "storage", 
+    "required-ec2"
+  ], 
+  "openstackcindercli": [
+    "cloud", 
+    "openstack", 
+    "storage", 
+    "required-ec2"
+  ], 
+  "openstackglance": [
+    "cloud", 
+    "openstack", 
+    "required-ec2"
+  ], 
+  "openstacknovacli": [
+    "cloud", 
+    "openstack", 
+    "required-ec2"
+  ], 
+  "openstackswiftcli": [
+    "cloud", 
+    "openstack", 
+    "storage", 
+    "required-ec2"
+  ], 
+  "partitionwithfdisk": [
+    "storage", 
+    "partitioning", 
+    "lab"
+  ], 
+  "postgresqladministration": [
+    "database", 
+    "postgresql", 
+    "lab"
+  ], 
+  "postgresqlperformance": [
+    "database", 
+    "postgresql", 
+    "performance", 
+    "lab"
+  ], 
+  "puppetbasics": [
+    "config-management", 
+    "puppet", 
+    "lab", 
+    "broken-env", 
+    "wip"
+  ], 
+  "setupapachevhosts": [
+    "web-server", 
+    "apache", 
+    "networking", 
+    "lab", 
+    "ready"
+  ], 
+  "setupnfs": [
+    "storage", 
+    "networking", 
+    "nfs", 
+    "lab", 
+    "ready"
+  ], 
+  "setupraid": [
+    "storage", 
+    "raid", 
+    "lab"
+  ], 
+  "setupyumrepo": [
+    "package-management", 
+    "yum", 
+    "lab", 
+    "broken-env", 
+    "wip"
+  ], 
+  "sshkeysbasics": [
+    "security", 
+    "ssh", 
+    "networking", 
+    "shared"
+  ], 
+  "sudoconfig": [
+    "security", 
+    "sudo", 
+    "administration", 
+    "lab"
+  ], 
+  "svnbasics": [
+    "programming", 
+    "vcs", 
+    "svn", 
+    "shared", 
+    "ready"
+  ], 
+  "swapbasics": [
+    "storage", 
+    "swap", 
+    "memory", 
+    "lab", 
+    "ready"
+  ], 
+  "systemctlbasics": [
+    "administration", 
+    "services", 
+    "systemd", 
+    "lab", 
+    "broken-env", 
+    "wip"
+  ], 
+  "monitoringcommands": [
+    "monitoring", 
+    "process", 
+    "administration", 
+    "shared", 
+    "ready"
+  ], 
+  "understandingstrace": [
+    "debugging", 
+    "process", 
+    "programming", 
+    "lab", 
+    "ready"
+  ], 
+  "xfsbasics": [
+    "storage", 
+    "filesystem", 
+    "xfs", 
+    "lab", 
+    "ready"
+  ], 
+  "yumbasics": [
+    "package-management", 
+    "yum", 
+    "lab", 
+    "broken-env", 
+    "wip"
+  ]
+}
