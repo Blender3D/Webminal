@@ -15,7 +15,7 @@
     {
       "guid": "webminal",
       "name": "Webminal",
-      "description": "Webminal is a free, browser-based Linux terminal and learning platform running since 2011 on a single server with 8GB RAM. It provides real shell access (not a simulation) for students to learn Linux commands, system administration, and programming. Features include 38 hands-on tutorials, a Root Lab powered by User Mode Linux for practicing fdisk/LVM/RAID with full root access, live command tracking via eBPF, and a shared MySQL database for SQL practice. Used by students from Harvard, MIT, Stanford, Georgia Tech, Thapar, SRMIST, and 2,700+ institutions across 50+ countries.",
+      "description": "Webminal is a free, browser-based Linux terminal and learning platform running since 2011 on a single server with 8GB RAM. It provides real shell access (not a simulation) for students to learn Linux commands, system administration, and programming. Features include 38 hands-on tutorials, a Root Lab powered by User Mode Linux for practicing fdisk/LVM/RAID with full root access, live command tracking via eBPF, and MySQL practice inside the Root Lab. Since December 2026 a Browser Lab runs a real Linux machine inside the learner's own browser tab, and a Kernel Lab on the same engine teaches writing Linux kernel modules. Used by students from Harvard, MIT, Stanford, Georgia Tech, Thapar, SRMIST, and 2,700+ institutions across 50+ countries.",
       "webpageUrl": {
         "url": "https://www.webminal.org"
       },
@@ -57,10 +57,10 @@
         "guid": "foss-united-grant",
         "status": "active",
         "name": "FOSS United Project Grant - Webminal 2026",
-        "description": "Developer stipend to work full-time on Webminal and infrastructure costs. See Milestones below for more details",
+        "description": "Developer stipend to work full-time on Webminal and infrastructure costs. Milestone-based. See Milestones below for more details",
         "amount": 600000,
         "currency": "INR",
-        "frequency": "Quaterly",
+        "frequency": "other",
         "channels": [
           "bank-transfer"
         ],
@@ -73,34 +73,57 @@
               "Python 2.7 to Python 3 migration complete",
               "Per-user course-progress system",
               "Course dashboard showing each user's available,in-progress,completed courses with progress bars",
-              "Tutorial verification harness: step-by-step shell-predicate checks; ",
-              "Refactor codebase and isolate secrets into separate config",	      
-	      "Explore Migration path to Hetzner dedicated server"
+              "Tutorial verification : step-by-step validation checks",
+              "Refactor codebase and isolate secrets into separate config",
+              "Explore Migration path to Hetzner dedicated server"
+            ],
+            "progress": [
+              "Done: Per-user course-progress system (live since July 2026)",
+              "Done: Course dashboard with available, in-progress and completed courses and progress bars (live since July 2026)",
+              "Done: Migration path explored and written down: Rocky Linux 10 on the current provider first (automated build, tested on a test server in November 2026), Hetzner bare metal as the second phase",
+              "Built, not live yet: Python 3 migration. The code runs on both Python 2.7 and 3.11; the live site switches with the move to Rocky Linux 10",
+              "Built, not live yet: Tutorial verification (check specs, verify API, per-objective scorecard). Works on the development and test servers; goes live with the move to Rocky Linux 10",
+              "In progress: Secrets in a separate config. The new server build reads database, cache and session keys from a config file outside the code; the remaining keys follow before the move"
             ]
           },
           {
             "id": "milestone-2",
             "title": "Course Platform: Developer Features and Testing Infrastructure",
-            "status": "pending",
+            "status": "in-progress",
             "targets": [
               "Add Jupyter notebook access",
               "Allow small static webhosting with html",
               "PostgreSQL access to all users",
-              "More hands-on tutorials: nginx, Podman, SSL/TLS, containers, networking",              
+              "More hands-on tutorials: nginx, Podman, SSL/TLS, containers, networking",
               "Per-step runtime verification: 'Verify Task' button, student cannot advance until the check passes",
-              "Visual refresh: UX patterns (lesson cards, progress bars, sidebar layout) into existing Flask templates",
+              "New UX: Lesson cards, progress bars, sidebar layout into existing Flask templates",
               "Browser-based UI regression test suite runs as part of CI jobs",
               "Monitor infra via watchdog and rootkits"
+            ],
+            "progress": [
+              "In progress: Jupyter notebook access. Prototype runs for one test account; rollout design written",
+              "Not started: Small static web hosting (design written)",
+              "Not started: PostgreSQL access for all users (PostgreSQL is available inside the Root Lab only)",
+              "Not started: New tutorials on nginx, Podman, SSL/TLS, containers, networking",
+              "Built, not live yet: 'Verify Task' button with per-objective results; blocking the next step until the check passes is partly done",
+              "In progress: New UX. Course cards with lesson status are live on the public courses page; one-click Run buttons in lessons are live for the kernel course and staged for the basics course",
+              "In progress: Browser-based tests. Headless-browser suites exist for the Browser Lab and Kernel Lab and a real-terminal test bot checks tutorials (19 of 44 lab tutorials verified); not running in CI yet",
+              "Not started: Watchdog and rootkit monitoring"
             ]
           },
           {
             "id": "milestone-3",
             "title": "Linux Kernel Programming Course",
-            "status": "pending",
+            "status": "in-progress",
             "targets": [
               "character drivers: Need to explore this further",
               "Pre-install kernel-headers on all environment",
               "integrate basic/mid level kernel courses into platform"
+            ],
+            "progress": [
+              "Done: Character drivers explored and built into lessons. Ten kernel lessons: first module, parameters, /proc files, reading an Oops, character device, ioctl, blocking read, kernel thread, workqueue, RAM disk block driver",
+              "Done for the Kernel Lab: compiler, kernel headers and a practice kernel are pre-installed in the lab image (nothing to install). Not done on the server shell",
+              "In progress: Integration into the platform. The Kernel Lab is live since 2 December 2026 with a menu link and one-click Run buttons; four lessons are listed, six more open by link; no course card or progress tracking yet"
             ]
           },
           {
@@ -112,11 +135,12 @@
               "Re-enable Group feature so professors can see all enrolled students' course progress",
               "Achievement badges like Quick Learner, Slow but Steady etc",
               "Improvements to Group feature for university classroom adoption (staff options to access students files/outputs/reports)",
-              "Self-hostable distribution: Docker compose so edu institutions can run a private Webminal instance on their own server.",
-              "Reachout to more universities and send new updates to existing school/colleges"
+              "Self-hostable: Docker compose so edu institutions can run a private Webminal instance on their own server.",
+              "Reachout to current universities staffs and send new updates to existing school/colleges"
             ]
           }
-        ]
+        ],
+        "milestonesUpdated": "2026-12-07"
       },
       {
         "guid": "yearly-hosting",
